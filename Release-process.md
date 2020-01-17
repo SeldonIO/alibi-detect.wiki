@@ -38,4 +38,4 @@
 
     ```make push_pypi```
 
-11. Bump the version in `alibi-detect/version.py` to 0.1.2dev and push
+11. Bump the version in `alibi-detect/version.py` to the development version (e.g. 0.1.2 to 0.1.2dev) and push
