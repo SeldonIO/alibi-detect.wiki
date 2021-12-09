@@ -22,6 +22,8 @@
 
    ```git push origin v0.1.1```
 
+   (if you name the upstream SeldonIO repo something other than `origin`, e.g. `upstream`, you will need to use this in place of `origin`)
+
 7. Build the python package
 
     ```make build_pypi```
