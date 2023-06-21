@@ -34,7 +34,7 @@
 
 9. Check that it can be installed from the test PyPI, in a clean conda/virtual environment run
 
-    ```pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple "alibi-detect[all]"```
+    ```pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple "alibi-detect[all]" --no-cache-dir```
 
 10. As a minimum check that you can `import alibi-detect` and `from alibi_detect.cd import *` (or `.ad`/`.od`) without issues (**NB:** you may need to `cd` out of the current directory to import the newly installed version of `alibi-detect` rather than the sources residing in the `alibi` folder - to make sure, check the `alibi_detect.__path__` variable).
 If everything works, publish to real PyPI
