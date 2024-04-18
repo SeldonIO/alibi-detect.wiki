@@ -2,7 +2,7 @@
 
    ``` git clone git@github.com:SeldonIO/alibi-detect.git```
 
-1. Bump the version in `alibi-detect/version.py` to the release version (e.g. 0.1.1.dev0 to 0.1.1)
+1. Bump the version in `alibi-detect/version.py` to the release version (e.g. `0.1.1.dev0` to `0.1.1`)
 
 2. Add any changes from the previous release to `CHANGELOG.md`, follow the style of [Keep a changelog](https://keepachangelog.com/en/1.0.0/). Update the `version` and `date` entries in the "Citations" section at the bottom of the `README.md`. **Bonus:** If you `pip install grip` and then run `grip` in the command line from the root directory of alibi-detect, it will serve `README.md` in the browser. You can change the path to `/CHANGELOG.md` to check if changes render properly. Github may rate-limit this so you may need to set up a personal access token.
 
@@ -43,4 +43,4 @@ If everything works, publish to real PyPI
 
 11. On Github a release will be automatically published when you pushed the tag, edit the release (go to Releases -> click on the new tag -> Edit) and copy the changes relevant to this release from CHANGELOG.md
 
-12. Bump the version in `alibi-detect/version.py` to the next development version (e.g. 0.1.1 to 0.1.2.dev0) and push
+12. Bump the version in `alibi-detect/version.py` to the next development version (e.g. `0.1.1` to `0.1.2.dev0`) and push
